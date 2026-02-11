@@ -1,0 +1,23 @@
+{
+    "name": "Web3Wallet",
+    "alias": "web3wallet",
+    "description": "Web3 钱包管理模块，支持多链钱包创建、代币管理和交易",
+    "keywords": ["web3", "wallet", "blockchain", "crypto", "transaction"],
+    "version": "1.0.0",
+    "type": "core",
+    "priority": 10,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Web3Wallet\\Providers\\Web3WalletServiceProvider"
+    ],
+    "files": []
+}
